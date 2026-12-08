@@ -87,7 +87,7 @@
     "jest": "^30.4.2",
     "jest-esbuild": "^0.4.0",
     "moment-timezone": "^0.6.3",
-    "tar": "^7.5.22"
+    "tar": "^8.0.2"
   },
   "overrides": {
     "picomatch": "^4.0.5",
